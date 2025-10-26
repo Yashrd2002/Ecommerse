@@ -1,0 +1,23 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: WALLET-SERVICE
+  datasource:
+    url: jdbc:mysql://localhost:3306/wallet
+    username: root
+    password: Yash@2002
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+stripe:
+  secret:
+    key: sk_test_51SGbgWRZKCmMiT70NHaBHvsEH4U12CWQxtHihl8H5Ljt4rQMDupNL2CnDPC4AoGWfSJaB10SvVhPLP526pf2qJUE00nUDQkPlb
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
